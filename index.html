@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <meta name="theme-color" content="#0a0a0a"/>
+  <title>猛鬼宿舍 · Haunted Dorm (Web)</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div id="app">
+    <header class="hud">
+      <div class="hud-left">
+        <div class="hud-item">❤️ <span id="hp">100</span></div>
+        <div class="hud-item">🕯️ <span id="sanity">0</span></div>
+        <div class="hud-item">👻 波次 <span id="wave">1</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="hud-item">⏱️ <span id="time">00:00</span></div>
+      </div>
+    </header>
+
+    <canvas id="game" width="360" height="640"></canvas>
+
+    <div class="toolbar">
+      <button class="btn" data-build="lamp">灯塔<br><small>¥20</small></button>
+      <button class="btn" data-build="ward">法阵<br><small>¥35</small></button>
+      <button class="btn" data-build="cannon">加农<br><small>¥55</small></button>
+      <button class="btn btn-ghost" id="sleep-btn">睡觉加成</button>
+      <button class="btn btn-secondary" id="sell-btn">卖出</button>
+    </div>
+
+    <div id="toast"></div>
+
+    <div id="tutorial" class="overlay">
+      <div class="card">
+        <h2>猛鬼宿舍 · Web</h2>
+        <p>目标：守住房门，活下去！</p>
+        <ol>
+          <li>下方选择建造，然后在地图上点一格放置。</li>
+          <li>金币=🕯️理智，随时间增长；<b>睡觉加成</b>短暂提升收入。</li>
+          <li>建筑不可完全封路，否则无法放置。</li>
+          <li>清除建筑：点选格子后点<b>卖出</b>。</li>
+        </ol>
+        <button id="start-btn" class="btn btn-primary">开始游戏</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
